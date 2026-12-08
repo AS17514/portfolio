@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AS — 游戏程序 / 技术美术</title>
-  <meta name="description" content="AS 的个人作品集。游戏程序 / 技术美术，独立完成回合制策略游戏 The Law 的全部后端系统。">
+  <title>AS — 游戏开发 / 技术美术（渲染向）</title>
+  <meta name="description" content="AS 的个人作品集。游戏开发 / 渲染向技术美术，关注规则、工具与画面之间的连接；负责《The Law》的玩法规则与系统架构，以及《逆元渗透》的规则层、数据层与工具链。">
   <meta name="theme-color" content="#0d0c0a">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d0c0a'/%3E%3Crect x='40' y='8' width='16' height='16' fill='%23c33628'/%3E%3Ctext x='8' y='46' font-family='Georgia,serif' font-size='34' fill='%23f2ecdf'%3EAS%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="/baseline/styles.css">
@@ -21,7 +21,7 @@
     </a>
     <nav class="site-nav" aria-label="主导航">
       <a href="#about"><span aria-hidden="true">壱</span> 关于</a>
-      <a href="#the-law"><span aria-hidden="true">弐</span> 近作</a>
+      <a href="#the-law"><span aria-hidden="true">弐</span> 作品</a>
       <a href="#contact"><span aria-hidden="true">参</span> 联络</a>
     </nav>
   </header>
@@ -441,33 +441,61 @@
               <span class="hero__initial hero__initial--s" aria-hidden="true">S</span>
             </h1>
             <div class="hero__ident">
-              <p class="hero__role">游戏程序 / 技术美术</p>
+              <p class="hero__role">游戏开发 / 技术美术</p>
               <span class="hero__seal" aria-hidden="true">序</span>
             </div>
           </div>
 
           <p class="hero__line">把规则写成世界<span class="hero__fullstop" aria-hidden="true">。</span></p>
-          <p class="hero__sub">独立游戏开发者 — Unity / C# / 系统设计</p>
-          <a class="hero__work" href="#the-law">
-            <span class="hero__work-no" aria-hidden="true">01</span>
-            <span>近作 — The Law / 回合制策略</span>
-            <span class="hero__work-arrow" aria-hidden="true">→</span>
-          </a>
+          <p class="hero__sub">游戏开发 / 技术美术 — Unity / C# / 渲染与系统</p>
+          <div class="hero__works" aria-label="精选作品">
+            <a class="hero__work" href="#the-law">
+              <span class="hero__work-no" aria-hidden="true">01</span>
+              <span>The Law / 回合制剧情</span>
+              <span class="hero__work-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="hero__work" href="#inverse">
+              <span class="hero__work-no" aria-hidden="true">02</span>
+              <span>逆元渗透 / 编程爬塔</span>
+              <span class="hero__work-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
         </div>
 
         <aside class="hero__project" aria-label="精选作品">
-          <a class="project-card" href="#the-law">
-            <span class="project-card__top">
-              <span>SELECTED WORK</span>
-              <span>NO. 01</span>
-            </span>
-            <span class="project-card__title">The Law</span>
-            <span class="project-card__meta">
-              <span>回合制策略游戏</span>
-              <span class="project-card__arrow" aria-hidden="true">→</span>
-            </span>
-            <span class="project-card__note">独立完成全部后端系统</span>
-          </a>
+          <div class="project-switch" role="group" aria-label="精选作品切换">
+            <span class="project-switch__label">WORKS</span>
+            <button class="project-switch__btn is-active" type="button" data-project-btn="0" aria-pressed="true">01</button>
+            <button class="project-switch__btn" type="button" data-project-btn="1" aria-pressed="false">02</button>
+          </div>
+
+          <div class="project-stack">
+            <a class="project-card is-active" href="#the-law" data-project-slide="0">
+              <span class="project-card__top">
+                <span>SELECTED WORK</span>
+                <span>NO. 01</span>
+              </span>
+              <span class="project-card__title">The Law</span>
+              <span class="project-card__meta">
+                <span>回合制剧情向</span>
+                <span class="project-card__arrow" aria-hidden="true">→</span>
+              </span>
+              <span class="project-card__note">玩法规则 · 系统架构</span>
+            </a>
+
+            <a class="project-card" href="#inverse" data-project-slide="1" aria-hidden="true" inert>
+              <span class="project-card__top">
+                <span>SELECTED WORK</span>
+                <span>NO. 02</span>
+              </span>
+              <span class="project-card__title project-card__title--cn">逆元渗透</span>
+              <span class="project-card__meta">
+                <span>编程棋盘爬塔</span>
+                <span class="project-card__arrow" aria-hidden="true">→</span>
+              </span>
+              <span class="project-card__note">Game Jam 优秀奖 · 规则与工具</span>
+            </a>
+          </div>
         </aside>
 
         <div class="hero__caption" aria-hidden="true" data-caption>空镜头 01 — 帰り道 / 17:42</div>
@@ -505,191 +533,47 @@
             <span class="about__head-index" aria-hidden="true">壱</span>
             <h2 class="about__title" id="about-title">关于我</h2>
             <span class="about__seal" aria-hidden="true">人</span>
-            <p class="about__head-note" aria-hidden="true">PROFILE / 001<br>GAME PROGRAMMER<br>TECHNICAL ARTIST</p>
+            <p class="about__head-note" aria-hidden="true">PROFILE / 001<br>GAME DEVELOPER<br>TECHNICAL ARTIST</p>
           </header>
 
           <figure class="id-plate reveal">
             <div class="id-plate__head">
-              <span>EMPTY FRAME / 02:14</span>
+              <span>PORTRAIT / 001</span>
               <span>SELF — 001</span>
             </div>
             <div class="id-plate__art">
-              <svg class="id-plate__svg" viewBox="0 0 600 760" preserveAspectRatio="xMidYMid slice" focusable="false" role="presentation">
-                <defs>
-                  <linearGradient id="plate-room" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0" stop-color="#12100e"/>
-                    <stop offset=".55" stop-color="#100e0c"/>
-                    <stop offset="1" stop-color="#080706"/>
-                  </linearGradient>
-                  <linearGradient id="plate-window" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0" stop-color="#1a2225"/>
-                    <stop offset=".65" stop-color="#333a3a"/>
-                    <stop offset="1" stop-color="#4a463c"/>
-                  </linearGradient>
-                  <linearGradient id="plate-screen" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0" stop-color="#24201a"/>
-                    <stop offset="1" stop-color="#171410"/>
-                  </linearGradient>
-                  <linearGradient id="plate-beam" x1="0" y1="0" x2=".8" y2="1">
-                    <stop offset="0" stop-color="#e5d6bc" stop-opacity=".13"/>
-                    <stop offset="1" stop-color="#e5d6bc" stop-opacity="0"/>
-                  </linearGradient>
-                  <radialGradient id="plate-glow" cx="50%" cy="50%" r="50%">
-                    <stop offset="0" stop-color="#e6d7bd" stop-opacity=".35"/>
-                    <stop offset="1" stop-color="#e6d7bd" stop-opacity="0"/>
-                  </radialGradient>
-                  <radialGradient id="plate-vignette" cx="50%" cy="46%" r="72%">
-                    <stop offset=".45" stop-color="#040404" stop-opacity="0"/>
-                    <stop offset="1" stop-color="#040404" stop-opacity=".72"/>
-                  </radialGradient>
-                  <filter id="plate-blur" x="-50%" y="-50%" width="200%" height="200%">
-                    <feGaussianBlur stdDeviation="14"/>
-                  </filter>
-                </defs>
-
-                <rect width="600" height="760" fill="url(#plate-room)"/>
-                <g stroke="#948570" stroke-opacity=".1" stroke-width="1">
-                  <path d="M0 116h600M0 454h600"/>
-                  <path d="M426 0v454M512 0v454"/>
-                </g>
-
-                <g>
-                  <rect x="48" y="46" width="292" height="322" fill="url(#plate-window)"/>
-                  <circle cx="274" cy="124" r="82" fill="#d8ccb8" opacity=".12" filter="url(#plate-blur)"/>
-                  <circle cx="274" cy="124" r="32" fill="#e1d5bf" opacity=".52"/>
-                  <g fill="#101416" opacity=".7">
-                    <path d="M48 310h38v-37h28v37h45v-58h33v58h40v-24h28v24h50v-48h30v48z"/>
-                    <path d="M48 333c42-18 84-12 113 1 31 14 61 14 91 2 25-10 51-9 88 4v28H48z" opacity=".5"/>
-                  </g>
-                  <g fill="#d8cbb5" opacity=".3">
-                    <rect x="84" y="288" width="3" height="3"/>
-                    <rect x="161" y="268" width="4" height="3"/>
-                    <rect x="238" y="300" width="3" height="3"/>
-                    <rect x="307" y="258" width="3" height="3"/>
-                  </g>
-                  <g stroke="#080807" fill="none">
-                    <rect x="48" y="46" width="292" height="322" stroke-width="12"/>
-                    <path d="M194 46v322M48 207h292" stroke-width="7"/>
-                  </g>
-                  <path d="M340 46h42c-7 55-4 131-13 178-9 49-23 100-29 144h-28c7-59 13-115 17-168 4-62 3-111 11-154z" fill="#c0b29d" opacity=".07"/>
-                  <path d="M35 40c-4 92-1 201 3 338l15-2C48 242 49 132 53 39z" fill="#c0b29d" opacity=".05"/>
-                  <path d="M48 368l264 1 158 392H-40z" fill="url(#plate-beam)"/>
-                </g>
-
-                <rect y="486" width="600" height="274" fill="#080706"/>
-                <path d="M0 486h600v7H0z" fill="#80715e" opacity=".35"/>
-                <path d="M0 506h600" stroke="#1c1814" stroke-width="1"/>
-
-                <g>
-                  <rect x="316" y="246" width="246" height="166" rx="2" fill="#171411" stroke="#8f806b" stroke-opacity=".5"/>
-                  <rect x="327" y="257" width="224" height="137" fill="url(#plate-screen)"/>
-                  <g fill="#d8cbb4">
-                    <rect x="344" y="279" width="57" height="3" opacity=".3"/>
-                    <rect x="410" y="279" width="28" height="3" opacity=".18"/>
-                    <rect x="344" y="294" width="30" height="2.5" opacity=".18"/>
-                    <rect x="383" y="294" width="91" height="2.5" opacity=".25"/>
-                    <rect x="355" y="309" width="48" height="2.5" opacity=".22"/>
-                    <rect x="412" y="309" width="65" height="2.5" opacity=".12"/>
-                    <rect x="355" y="324" width="82" height="2.5" opacity=".2"/>
-                    <rect x="446" y="324" width="30" height="2.5" opacity=".11"/>
-                    <rect x="344" y="350" width="100" height="2.5" opacity=".14"/>
-                    <rect x="344" y="365" width="61" height="2.5" opacity=".1"/>
-                  </g>
-                  <g fill="#c74230">
-                    <rect x="344" y="337" width="33" height="3" opacity=".8"/>
-                    <circle cx="535" cy="381" r="2.5"/>
-                  </g>
-                  <g stroke="#d8cbb4" stroke-width="1" opacity=".14">
-                    <path d="M355 342h12M456 294h17M472 365h48"/>
-                  </g>
-                  <path d="M422 412h35v43h-35z" fill="#14110e"/>
-                  <path d="M396 454h87l13 20h-113z" fill="#0b0908" stroke="#6e604e" stroke-opacity=".35"/>
-                  <path d="M481 456c33 4 53 14 58 34" stroke="#4c4134" stroke-width="2" fill="none" opacity=".45"/>
-                </g>
-
-                <g>
-                  <ellipse cx="442" cy="538" rx="165" ry="38" fill="url(#plate-glow)" opacity=".35"/>
-                  <path d="M285 528l240-1 41 67-309 3z" fill="#12100d" stroke="#8b7b64" stroke-opacity=".42"/>
-                  <path d="M304 540l193-1 23 40-238 2z" fill="#080706" stroke="#6f604d" stroke-opacity=".28"/>
-                  <g stroke="#b3a48d" stroke-opacity=".24">
-                    <path d="M320 545l10 32M342 545l10 32M364 545l10 32M386 545l10 32M408 545l10 32M430 545l10 32M452 545l10 32M474 545l10 32"/>
-                    <path d="M315 554l198-2M311 566l204-2M307 578l208-2"/>
-                  </g>
-                  <path d="M520 565c34 6 51 20 53 42" stroke="#4b4034" stroke-width="4" fill="none" stroke-linecap="round"/>
-                </g>
-
-                <g>
-                  <path d="M150 470h58v55c0 9-8 15-17 15h-24c-9 0-17-6-17-15z" fill="#a53024"/>
-                  <path d="M208 484c20-4 31 7 27 21-3 10-12 15-25 13" fill="none" stroke="#a53024" stroke-width="7"/>
-                  <ellipse cx="179" cy="470" rx="29" ry="7" fill="#0c0a09"/>
-                  <ellipse cx="179" cy="470" rx="23" ry="4.5" fill="#5b2a20"/>
-                  <g stroke="#d4c6af" fill="none" stroke-width="2" opacity=".16">
-                    <path d="M167 454c-8-14 4-20-2-34M183 450c7-14-1-21 4-33M197 457c-5-10 5-17 2-24"/>
-                  </g>
-                  <path d="M191 489h18v2h-18z" fill="#d5c6ad" opacity=".28"/>
-                </g>
-
-                <g>
-                  <path d="M76 516h98l12 17H68z" fill="#d4c6b0" opacity=".17"/>
-                  <path d="M78 524h90l8 12H71z" fill="#d4c6b0" opacity=".1"/>
-                  <path d="M87 536l55-4 2 3-57 4z" fill="#d4c6b0" opacity=".3"/>
-                  <path d="M87 543l37-2" stroke="#d4c6b0" opacity=".15"/>
-                  <path d="M159 521l20 26" stroke="#b03a2c" stroke-width="3" opacity=".75"/>
-                </g>
-
-                <g>
-                  <path d="M535 437v61" stroke="#5c5041" stroke-width="2"/>
-                  <path d="M493 421c0-34 18-54 43-54s43 20 43 54" fill="none" stroke="#8a7b66" stroke-width="4" opacity=".6"/>
-                  <path d="M492 430c-11 1-17 11-16 25 1 12 8 19 18 18l7-2v-39z" fill="#0c0a09" stroke="#8a7b66" stroke-opacity=".35"/>
-                  <path d="M580 430c11 1 17 11 16 25-1 12-8 19-18 18l-7-2v-39z" fill="#0c0a09" stroke="#8a7b66" stroke-opacity=".35"/>
-                </g>
-
-                <g>
-                  <path d="M32 349v139M32 488h85" stroke="#514538" stroke-width="2" opacity=".4"/>
-                  <path d="M32 393h57" stroke="#0a0908" stroke-width="6"/>
-                  <path d="M58 400c-2 28-14 53-32 73M70 400c3 31 17 54 37 69" stroke="#0a0908" stroke-width="2" fill="none" opacity=".6"/>
-                </g>
-
-                <g fill="#d0c1a9" opacity=".35">
-                  <circle cx="350" cy="93" r="1.3"/>
-                  <circle cx="381" cy="146" r="1"/>
-                  <circle cx="463" cy="68" r="1.1"/>
-                  <circle cx="530" cy="216" r="1"/>
-                  <circle cx="75" cy="416" r="1.1"/>
-                </g>
-                <rect width="600" height="760" fill="url(#plate-vignette)"/>
-              </svg>
-              <span class="id-plate__art-label" aria-hidden="true">无人值守 / 深夜</span>
-              <span class="id-plate__art-time" aria-hidden="true">02:14</span>
+              <img class="id-plate__avatar" src="/images/avatar.webp" alt="AS 的头像" width="900" height="900" loading="lazy" decoding="async">
+              <span class="id-plate__art-label" aria-hidden="true">PORTRAIT / AS</span>
+              <span class="id-plate__art-time" aria-hidden="true">001</span>
             </div>
             <figcaption class="id-plate__foot">
               <span class="id-plate__mark" aria-hidden="true">AS</span>
               <span class="id-plate__cap">
-                <strong>游戏程序 / 技术美术</strong>
+                <strong>游戏开发 / 技术美术（渲染向）</strong>
               </span>
             </figcaption>
           </figure>
 
           <div class="about__copy reveal">
-            <p class="eyebrow about__eyebrow">ABOUT / 从数据到世界</p>
+            <p class="eyebrow about__eyebrow">ABOUT / 从规则到画面</p>
             <p class="about__lead">把数据写成行为，<br>把行为写成世界。</p>
-            <p class="about__bio">热爱游戏开发，专注于 <strong>Unity C#</strong> 后端逻辑与系统架构设计。善于用数据定义行为，追求代码的可维护性与可扩展性。目前独立完成了回合制策略游戏<strong>《The Law》</strong>的全部后端系统。</p>
+            <p class="about__bio">游戏开发 / 技术美术方向，偏渲染与系统。负责过两款回合制 / 战棋项目的玩法规则、系统架构与配置管线；也在持续练习 <strong>URP Shader</strong>，关注规则、工具与画面之间的连接。习惯先把问题拆成结构，再落成可维护的实现。</p>
 
             <dl class="stats" aria-label="项目与技能数据">
               <div class="stat">
                 <span class="stat__no" aria-hidden="true">01</span>
                 <dt class="stat__label">游戏项目</dt>
-                <dd class="stat__value">1</dd>
+                <dd class="stat__value">2</dd>
               </div>
               <div class="stat">
                 <span class="stat__no" aria-hidden="true">02</span>
-                <dt class="stat__label">技术栈熟练</dt>
-                <dd class="stat__value">C# / Unity</dd>
+                <dt class="stat__label">技术栈</dt>
+                <dd class="stat__value stat__value--stack">C# / C++ / Unity<span>数据结构与算法</span></dd>
               </div>
               <div class="stat">
                 <span class="stat__no" aria-hidden="true">03</span>
-                <dt class="stat__label">设计模式应用</dt>
-                <dd class="stat__value">5+</dd>
+                <dt class="stat__label">Shader 练习</dt>
+                <dd class="stat__value">8</dd>
               </div>
             </dl>
 
@@ -707,17 +591,50 @@
 
         <article class="law reveal" id="the-law" aria-labelledby="law-title">
           <div class="law__head">
-            <p class="eyebrow law__eyebrow"><span class="law__square" aria-hidden="true"></span>SELECTED WORK / 01</p>
-            <h3 class="law__title" id="law-title">
-              <span class="law__the">The</span>
-              <span class="law__name">Law</span>
-            </h3>
-            <p class="law__sub">回合制策略游戏 <span aria-hidden="true">/</span> <span lang="en">TURN-BASED STRATEGY</span></p>
-            <span class="law__seal" aria-hidden="true">法</span>
+            <div class="law__masthead">
+              <div class="law__titleblock">
+                <p class="eyebrow law__eyebrow"><span class="law__square" aria-hidden="true"></span>SELECTED WORK / 01</p>
+              <h3 class="law__title" id="law-title">
+                <span class="law__the">The</span>
+                <span class="law__name">Law</span>
+              </h3>
+              <p class="law__sub">回合制剧情向游戏 <span aria-hidden="true">/</span> <span lang="en">TURN-BASED NARRATIVE</span></p>
+              <span class="law__seal" aria-hidden="true">法</span>
+                <a class="law__deco" href="/images/the-law-poster.webp" data-lightbox data-caption="《The Law》海报">
+                  <img src="/images/the-law-poster.webp" alt="《The Law》海报" width="1400" height="2265" loading="lazy" decoding="async">
+                  <span>POSTER / 法</span>
+                </a>
+              </div>
+              <figure class="law__poster law__poster--the-law">
+                <a class="law__poster-link" href="/images/the-law-title.webp" data-lightbox data-caption="《The Law》标题画面">
+                  <img src="/images/the-law-title.webp" alt="《The Law》标题画面" width="1600" height="888" loading="lazy" decoding="async">
+                </a>
+                <figcaption class="law__poster-caption"><span>KEY VISUAL / 01</span><span>VIEW ↗</span></figcaption>
+              </figure>
+            </div>
           </div>
 
           <div class="law__body">
-            <p class="law__desc">独立完成全部后端逻辑与核心系统的设计与实现，构建了完整的回合制战斗框架。</p>
+            <p class="law__desc">负责回合制战斗的玩法规则与核心框架，包括数据定义、状态调度与技能 / 骰子校验。</p>
+
+            <div class="law__section">
+              <h4 class="law__label">游戏画面 / GAMEPLAY</h4>
+              <div class="law__stills law__stills--two">
+                <figure class="law__still" style="--rot: -1deg">
+                  <a class="law__still-link" href="/images/the-law-gameplay-battle.webp" data-lightbox data-caption="《The Law》战斗界面 / 01">
+                    <img src="/images/the-law-gameplay-battle.webp" alt="《The Law》战斗界面：时间、点数与行动选择" width="1200" height="675" loading="lazy" decoding="async">
+                  </a>
+                  <figcaption>01 / 战斗</figcaption>
+                </figure>
+                <figure class="law__still" style="--rot: 1deg">
+                  <a class="law__still-link" href="/images/the-law-gameplay-map.webp" data-lightbox data-caption="《The Law》地图界面 / 02">
+                    <img src="/images/the-law-gameplay-map.webp" alt="《The Law》地图界面：自由器与节点路线" width="1200" height="675" loading="lazy" decoding="async">
+                  </a>
+                  <figcaption>02 / 地图</figcaption>
+                </figure>
+              </div>
+              <p class="law__view-hint">点击图片查看完整版 ↗</p>
+            </div>
 
             <div class="law__section">
               <h4 class="law__label">职责 / RESPONSIBILITIES</h4>
@@ -743,6 +660,128 @@
               <a class="law__link" href="https://github.com/AS17514/TheLaw" target="_blank" rel="noopener noreferrer">
                 <span>查看源码</span>
                 <span class="law__link-sub">GitHub / AS17514/TheLaw <span aria-hidden="true">↗</span></span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="law law--inverse reveal" id="inverse" aria-labelledby="inverse-title">
+          <div class="law__head">
+            <div class="law__masthead">
+              <div class="law__titleblock">
+                <p class="eyebrow law__eyebrow"><span class="law__square" aria-hidden="true"></span>SELECTED WORK / 02</p>
+              <h3 class="law__title law__title--cn" id="inverse-title">
+                <span class="law__the">Inverse</span>
+                <span class="law__name law__name--cn">逆元渗透</span>
+              </h3>
+              <p class="law__sub">编程棋盘爬塔 <span aria-hidden="true">/</span> <span lang="en">INVERSE ELEMENT INFILTRATION</span> · 已完成</p>
+              <span class="law__seal" aria-hidden="true">逆</span>
+              </div>
+              <figure class="law__poster law__poster--inverse">
+                <a class="law__poster-link" href="/images/inverse-poster.webp" data-lightbox data-caption="《逆元渗透》主视觉">
+                  <img src="/images/inverse-poster.webp" alt="《逆元渗透》主视觉：废墟城市与角色" width="1600" height="1000" loading="lazy" decoding="async">
+                </a>
+                <figcaption class="law__poster-caption"><span>KEY VISUAL / 02</span><span>VIEW ↗</span></figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="law__body">
+            <p class="law__desc">一个月 Game Jam 项目，获网易「问剑」Game Jam 优秀奖。用预设「程序」编排棋子的回合制战棋爬塔游戏；负责规则层、数据层、核心架构与 WPF 配置工具设计，打通从配置到运行时的资产链路。</p>
+
+            <div class="law__section">
+              <h4 class="law__label">游戏画面 / GAMEPLAY</h4>
+              <div class="law__stills">
+                <figure class="law__still" style="--rot: -1.2deg">
+                  <a class="law__still-link" href="/images/inverse-gameplay-event.webp" data-lightbox data-caption="《逆元渗透》事件界面 / 01">
+                    <img src="/images/inverse-gameplay-event.webp" alt="《逆元渗透》事件界面：角色与剧情选项" width="1200" height="750" loading="lazy" decoding="async">
+                  </a>
+                  <figcaption>01 / 事件</figcaption>
+                </figure>
+                <figure class="law__still" style="--rot: .8deg">
+                  <a class="law__still-link" href="/images/inverse-gameplay-editor.webp" data-lightbox data-caption="《逆元渗透》棋子编辑界面 / 02">
+                    <img src="/images/inverse-gameplay-editor.webp" alt="《逆元渗透》棋子编辑界面：移动与攻击规则" width="1200" height="750" loading="lazy" decoding="async">
+                  </a>
+                  <figcaption>02 / 编辑</figcaption>
+                </figure>
+                <figure class="law__still" style="--rot: -.7deg">
+                  <a class="law__still-link" href="/images/inverse-gameplay-battle.webp" data-lightbox data-caption="《逆元渗透》战斗界面 / 03">
+                    <img src="/images/inverse-gameplay-battle.webp" alt="《逆元渗透》战斗界面：棋盘与棋子" width="1200" height="750" loading="lazy" decoding="async">
+                  </a>
+                  <figcaption>03 / 战斗</figcaption>
+                </figure>
+              </div>
+              <p class="law__view-hint">点击图片查看完整版 ↗</p>
+            </div>
+
+            <div class="law__section">
+              <h4 class="law__label">职责 / RESPONSIBILITIES</h4>
+              <ol class="law__list">
+                <li><span class="law__list-no" aria-hidden="true">01</span>分层架构与统一执行管线</li>
+                <li><span class="law__list-no" aria-hidden="true">02</span>实时编辑、撤销与快照存档</li>
+                <li><span class="law__list-no" aria-hidden="true">03</span>事件池与遗物触发系统</li>
+                <li><span class="law__list-no" aria-hidden="true">04</span>WPF 配置器与 Unity 导入链路</li>
+              </ol>
+            </div>
+
+            <div class="law__section">
+              <h4 class="law__label">难点与解法 / CHALLENGES</h4>
+              <ol class="law__challenges">
+                <li class="law__challenge">
+                  <div class="law__challenge-head">
+                    <span class="law__challenge-no" aria-hidden="true">01</span>
+                    <h5>移动规则必须做到「加棋子只加配置」</h5>
+                  </div>
+                  <p>最初的方向 + 步数模型无法表达多路径、同方向步数集合、穿透与落点限制；每加一种棋子都要改判定代码，规则会迅速失控。</p>
+                  <p class="law__solution">解法：拆成 path → segment → step 三层数据；攻击方向用 Flags 位标志；配置器点选即合并步数、预览落点；规则层按路径独立判定。判定只写一份，新棋子只写配置。</p>
+                </li>
+                <li class="law__challenge">
+                  <div class="law__challenge-head">
+                    <span class="law__challenge-no" aria-hidden="true">02</span>
+                    <h5>配置器 → Unity 的资产链路不能有第二个「事实源」</h5>
+                  </div>
+                  <p>策划需要一个不依赖 Unity 的配置工具，但 Unity 资产需要稳定 Id、英文 assetName、能力去重；重复导入不能覆盖手工调整，桌面原始 JSON 也不能被回写。</p>
+                  <p class="law__solution">解法：WPF 单文件配置器只负责「产出数据」；桌面原始区只读，项目内副本补 assetName；导入器按 FNV 稳定 Id 生成资产、按指纹去重能力、重复导入删旧建新。配置器不碰资产身份，导入器不猜配置语义。</p>
+                  <p class="law__pipeline" aria-label="从配置到运行的链路">
+                    <span>WPF 配置器</span><i>→</i><span>JSON</span><i>→</i><span>项目副本 + assetName</span><i>→</i><span>导入器 / FNV Id</span><i>→</i><span>SO 资产</span><i>→</i><span>Bootstrap 注册</span><i>→</i><span>运行时查询</span>
+                  </p>
+                </li>
+                <li class="law__challenge">
+                  <div class="law__challenge-head">
+                    <span class="law__challenge-no" aria-hidden="true">03</span>
+                    <h5>实时编辑不能把「半截程序」带进战斗</h5>
+                  </div>
+                  <p>编辑要即时反馈，但撤销、快照和战斗开始时的状态一致性很难兼顾；表现层还要等动画完成，规则层又不能轮询 UI。</p>
+                  <p class="law__solution">解法：EditorSession 经 Resolver 写 GameState，编辑态标记入快照 + 会话级撤销栈；请求统一入队，Resolver 是唯一写入口；表现层订阅事件，规则层等待「表现完成」事件再切阶段。</p>
+                </li>
+              </ol>
+            </div>
+
+            <div class="law__section">
+              <h4 class="law__label">思路 / APPROACH</h4>
+              <ul class="law__approach">
+                <li><strong>契约先行</strong><span>配置器、JSON、导入器与运行时数据同构；工具只产数据，资产身份归导入器。</span></li>
+                <li><strong>单一写入口</strong><span>部署、升变、执行、事件都走统一管线，Resolver 落账；UI 只消费事件。</span></li>
+                <li><strong>依赖倒置</strong><span>Core ← Data ← Gameplay ← UI，asmdef 焊死依赖；Bootstrap 只负责装配。</span></li>
+              </ul>
+            </div>
+
+            <div class="law__section">
+              <h4 class="law__label">技术 / TECH</h4>
+              <ul class="law__tags" aria-label="技术栈">
+                <li>Unity</li>
+                <li>C#</li>
+                <li>分层架构</li>
+                <li>Addressables</li>
+                <li>WPF / .NET</li>
+                <li>JSON</li>
+              </ul>
+            </div>
+
+            <div class="law__actions">
+              <a class="law__link" href="https://github.com/AS17514/InverseElementInfiltration" target="_blank" rel="noopener noreferrer">
+                <span>查看源码</span>
+                <span class="law__link-sub">GitHub / AS17514/InverseElementInfiltration <span aria-hidden="true">↗</span></span>
               </a>
             </div>
           </div>
@@ -787,6 +826,12 @@
       <span class="contact__seal" aria-hidden="true">終</span>
     </div>
   </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="图片预览">
+    <button class="lightbox__close" type="button" aria-label="关闭图片预览">×</button>
+    <img class="lightbox__img" alt="">
+    <p class="lightbox__caption"></p>
+  </dialog>
 
   <script src="/baseline/script.js" defer></script>
 </body>
