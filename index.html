@@ -1,13 +1,793 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portfolio</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AS — 游戏程序 / 技术美术</title>
+  <meta name="description" content="AS 的个人作品集。游戏程序 / 技术美术，独立完成回合制策略游戏 The Law 的全部后端系统。">
+  <meta name="theme-color" content="#0d0c0a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d0c0a'/%3E%3Crect x='40' y='8' width='16' height='16' fill='%23c33628'/%3E%3Ctext x='8' y='46' font-family='Georgia,serif' font-size='34' fill='%23f2ecdf'%3EAS%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/baseline/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-head">
+    <a class="brand" href="#top" aria-label="AS 作品集，回到首页">
+      <span class="brand__mark" aria-hidden="true">AS</span>
+      <span class="brand__word">余白<small>PORTFOLIO — 2026</small></span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="#about"><span aria-hidden="true">壱</span> 关于</a>
+      <a href="#the-law"><span aria-hidden="true">弐</span> 近作</a>
+      <a href="#contact"><span aria-hidden="true">参</span> 联络</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="shots" aria-hidden="true">
+        <figure class="shot shot--dusk is-active" data-title="帰り道" data-time="17:42" data-label="空镜头 01 — 帰り道 / 17:42">
+          <svg class="shot__svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" focusable="false" role="presentation">
+            <defs>
+              <linearGradient id="dusk-sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#090b10"/>
+                <stop offset=".36" stop-color="#272226"/>
+                <stop offset=".61" stop-color="#5b3b36"/>
+                <stop offset=".79" stop-color="#9e4c3a"/>
+                <stop offset=".93" stop-color="#d68b62"/>
+                <stop offset="1" stop-color="#e9c69d"/>
+              </linearGradient>
+              <radialGradient id="dusk-sun" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#f4dab5"/>
+                <stop offset=".56" stop-color="#e7a06d"/>
+                <stop offset=".86" stop-color="#d26444"/>
+                <stop offset="1" stop-color="#c14a33"/>
+              </radialGradient>
+              <radialGradient id="dusk-halo" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#d55c3f" stop-opacity=".34"/>
+                <stop offset="1" stop-color="#d55c3f" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="dusk-road" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#0d0b0c"/>
+                <stop offset=".68" stop-color="#171314"/>
+                <stop offset="1" stop-color="#211918"/>
+              </linearGradient>
+              <linearGradient id="dusk-vignette" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#060708" stop-opacity=".5"/>
+                <stop offset=".45" stop-color="#060708" stop-opacity="0"/>
+                <stop offset="1" stop-color="#060708" stop-opacity=".5"/>
+              </linearGradient>
+              <filter id="dusk-blur" x="-40%" y="-40%" width="180%" height="180%">
+                <feGaussianBlur stdDeviation="24"/>
+              </filter>
+            </defs>
+
+            <rect width="1600" height="1000" fill="url(#dusk-sky)"/>
+            <ellipse cx="1168" cy="520" rx="430" ry="330" fill="url(#dusk-halo)" filter="url(#dusk-blur)"/>
+            <circle cx="1168" cy="520" r="224" fill="#d05b3e" opacity=".2" filter="url(#dusk-blur)"/>
+            <circle cx="1168" cy="520" r="218" fill="url(#dusk-sun)"/>
+
+            <g fill="#ead3b7">
+              <path d="M70 250c128-20 247-13 371 7l-2 12c-134-15-249-19-369 3z" opacity=".09"/>
+              <path d="M520 170c148-16 319-8 468 16l-3 10c-159-19-316-25-463-12z" opacity=".07"/>
+              <path d="M880 345c110-12 236-4 347 10l-2 9c-119-11-229-15-343-6z" opacity=".13"/>
+              <path d="M1030 465c104-7 222-2 320 8l-1 8c-108-7-211-9-317-4z" opacity=".11"/>
+              <path d="M168 555c182-19 416-10 574 12l-2 10c-190-18-397-22-570-9z" opacity=".06"/>
+            </g>
+            <g fill="#2a2020" opacity=".55">
+              <path d="M700 487c147-12 315-9 466 3l-1 10c-155-8-303-9-464 0z"/>
+              <path d="M885 438c85-5 163-2 228 3l-1 7c-80-3-149-3-226 0z" opacity=".6"/>
+            </g>
+
+            <g fill="#171313" opacity=".9">
+              <path d="M0 702l67-6 31 9 45-15 48 11 55-5 38 8 32-21 44 13 33-5 51 12 40-8 32 7 38-4 23 7 45-11 30 8 37-6 24 8 44-14 31 9 45-5 22 10 53-6 29 7 54-4 44 8 32-7 55 6 37 9 43-5 38 8 42-9 28 9 33-5 27 13 43-8 42 7 35-4 31 8 47-4 40 10 37-8 44 6 38-12 37 11 39-9 34 6 37-7 28 10 26-4 37 7v29H0z"/>
+            </g>
+            <g fill="#110f10">
+              <path d="M0 730l42 3 27-14 33 18 44-3 29-24 51 26 30-8 45 7 31-20 33 21 28-8 39 10 24-17 35 19 39-9 45 7 29-16 44 20 27-7 34 8 25-13 39 17 40-11 30 11 40-14 31 15 42-9 29 10 45-13 30 9 41-5 28 12 36-11 35 12 33-7 45 11 28-13 37 15 45-7 30 9V1000H0z"/>
+            </g>
+            <g fill="#0d0b0c">
+              <path d="M180 710h74v-47h88v47h58v-73h112v73h57v-34h84v34h68v-58h124v58h91v-43h97v43h130v-64h107v64h120v290H180z" opacity=".86"/>
+              <path d="M30 748h88v-54h64v54h76v-31h113v31h87v-83h68v83h61v-42h104v42h81v-57h133v57h97v-38h103v38h132v-55h81v55h94v252H30z"/>
+            </g>
+
+            <g stroke="#080708" fill="none" stroke-linecap="round">
+              <path d="M-80 256C210 330 637 360 1006 282c152-32 317-26 500 18" stroke-width="3.4"/>
+              <path d="M-60 292c250 83 635 92 934 12 173-46 355-30 560 22" stroke-width="2.4"/>
+              <path d="M-40 324c235 122 577 123 832 28 198-74 404-53 658 24" stroke-width="1.7"/>
+              <path d="M1006 282c-66 119-94 270-78 454" stroke-width="2.2"/>
+              <path d="M-30 384c279 78 537 65 746-18" stroke-width="1.4" opacity=".85"/>
+              <path d="M1072 405c146 53 286 78 442 36" stroke-width="1.7"/>
+            </g>
+
+            <g fill="#080708">
+              <rect x="1388" y="38" width="26" height="962"/>
+              <rect x="1236" y="198" width="326" height="15"/>
+              <rect x="1258" y="264" width="284" height="10"/>
+              <rect x="1375" y="118" width="51" height="76"/>
+              <rect x="1382" y="144" width="16" height="34" fill="#3a2b27"/>
+              <circle cx="1320" cy="206" r="8" fill="#c46a50" opacity=".72"/>
+              <circle cx="1476" cy="206" r="8" fill="#c46a50" opacity=".72"/>
+              <rect x="1000" y="278" width="13" height="722" opacity=".9"/>
+              <rect x="930" y="330" width="164" height="10" opacity=".9"/>
+              <rect x="940" y="382" width="146" height="7" opacity=".8"/>
+              <circle cx="941" cy="335" r="5" fill="#bd5e48" opacity=".65"/>
+              <circle cx="1083" cy="335" r="5" fill="#bd5e48" opacity=".65"/>
+              <rect x="296" y="468" width="8" height="532" opacity=".7"/>
+              <rect x="252" y="510" width="99" height="6" opacity=".7"/>
+              <path d="M1006 294l27-19 27 19z"/>
+              <path d="M999 356l20-14 20 14z" opacity=".7"/>
+            </g>
+            <g stroke="#d0b498" stroke-width="1.2" opacity=".4">
+              <path d="M1394 300c45 61 60 136 50 224"/>
+              <path d="M1410 300c-34 64-44 130-34 221"/>
+            </g>
+
+            <path d="M0 878l271-88 363 36 413-56 553 96v134H0z" fill="url(#dusk-road)"/>
+            <g stroke="#6d5548" fill="none" opacity=".28">
+              <path d="M0 954l366-118 382 30 458-65 394 80" stroke-width="1.4"/>
+              <path d="M88 1000l323-126 367 27 433-71 389 92" stroke-width="1"/>
+              <path d="M704 826l-27 174" stroke-width="1.1"/>
+              <path d="M1120 806l66 194" stroke-width="1.1"/>
+            </g>
+            <g fill="#0b090a">
+              <path d="M0 936c298-72 563-75 820-22 241 49 503 46 780-18v104H0z"/>
+              <path d="M1090 923l27-69 10 2-25 70z"/>
+              <circle cx="1106" cy="843" r="9"/>
+            </g>
+
+            <g stroke="#171112" stroke-width="2" fill="none" opacity=".8">
+              <path d="M730 334c12-11 23-11 34 0M775 313c9-8 18-8 27 0M821 350c8-7 15-7 23 0"/>
+              <path d="M642 278c8-7 16-7 23 0M675 263c7-6 13-6 20 0"/>
+            </g>
+            <g fill="#f1dfc6">
+              <circle cx="1267" cy="214" r="1.7" opacity=".5"/>
+              <circle cx="861" cy="404" r="1.2" opacity=".4"/>
+              <circle cx="1150" cy="644" r="1.5" opacity=".5"/>
+              <circle cx="1342" cy="718" r="1" opacity=".35"/>
+              <circle cx="962" cy="586" r="1.2" opacity=".35"/>
+              <path d="M918 548l18-7-14-3z" opacity=".55"/>
+              <path d="M736 604l16-8-14-2z" opacity=".4"/>
+              <path d="M1290 464l15-7-13-2z" opacity=".38"/>
+            </g>
+            <rect width="1600" height="1000" fill="url(#dusk-vignette)"/>
+          </svg>
+        </figure>
+        <figure class="shot shot--sea" data-title="海辺" data-time="06:12" data-label="空镜头 02 — 海辺 / 06:12">
+          <svg class="shot__svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" focusable="false" role="presentation">
+            <defs>
+              <linearGradient id="sea-sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#11171b"/>
+                <stop offset=".28" stop-color="#353d3e"/>
+                <stop offset=".56" stop-color="#89877d"/>
+                <stop offset=".79" stop-color="#cfc6b3"/>
+                <stop offset="1" stop-color="#eee3ce"/>
+              </linearGradient>
+              <linearGradient id="sea-water" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#6b6c67"/>
+                <stop offset=".06" stop-color="#3a4142"/>
+                <stop offset=".55" stop-color="#232c2e"/>
+                <stop offset="1" stop-color="#101618"/>
+              </linearGradient>
+              <radialGradient id="sea-sun" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#f6ecd8"/>
+                <stop offset=".7" stop-color="#e4d5ba"/>
+                <stop offset="1" stop-color="#d0bfa4"/>
+              </radialGradient>
+              <linearGradient id="sea-haze" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f0e5cf" stop-opacity="0"/>
+                <stop offset=".75" stop-color="#f0e5cf" stop-opacity=".32"/>
+                <stop offset="1" stop-color="#f0e5cf" stop-opacity="0"/>
+              </linearGradient>
+              <linearGradient id="sea-vignette" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#060809" stop-opacity=".46"/>
+                <stop offset=".5" stop-color="#060809" stop-opacity="0"/>
+                <stop offset="1" stop-color="#060809" stop-opacity=".6"/>
+              </linearGradient>
+              <filter id="sea-blur" x="-30%" y="-30%" width="160%" height="160%">
+                <feGaussianBlur stdDeviation="18"/>
+              </filter>
+            </defs>
+
+            <rect width="1600" height="1000" fill="url(#sea-sky)"/>
+            <circle cx="1168" cy="532" r="242" fill="#e5d7bd" opacity=".16" filter="url(#sea-blur)"/>
+            <circle cx="1168" cy="532" r="156" fill="url(#sea-sun)" opacity=".88"/>
+
+            <g fill="#222728" opacity=".48">
+              <path d="M40 318c208-28 405-23 583 8l-3 15c-204-23-386-29-577-8z"/>
+              <path d="M638 216c244-25 425-10 581 28l-5 13c-171-30-354-42-570-26z" opacity=".66"/>
+              <path d="M992 380c142-10 278-1 411 19l-3 12c-129-16-259-23-408-15z" opacity=".7"/>
+              <path d="M0 448c248-17 463 5 654 35l-4 16C443 470 250 459 0 478z" opacity=".53"/>
+              <path d="M1100 164c105-7 201 1 296 17l-2 11c-102-11-195-17-294-13z" opacity=".48"/>
+            </g>
+            <rect y="500" width="1600" height="135" fill="url(#sea-haze)"/>
+
+            <g fill="#181b1b">
+              <path d="M0 620h1600v14H0z"/>
+              <path d="M1060 630h540v8h-540z" opacity=".62"/>
+              <path d="M1270 584h24v36h-24zM1295 591h41v29h-41zM1341 576h15v44h-15zM1392 596h53v24h-53zM1461 586h19v34h-19z" opacity=".5"/>
+              <path d="M1205 604h31v16h-31z" opacity=".42"/>
+            </g>
+
+            <rect y="626" width="1600" height="374" fill="url(#sea-water)"/>
+            <g stroke="#bfb7a5" fill="none" stroke-linecap="round">
+              <path d="M90 690c210-15 414-9 601 4" opacity=".18"/>
+              <path d="M590 735c207-9 387-5 565 8" opacity=".15"/>
+              <path d="M850 660c184-10 360-3 496 8" opacity=".23"/>
+              <path d="M1120 705c120-5 230 0 341 7" opacity=".20"/>
+              <path d="M420 804c205-10 385-3 559 9" opacity=".11"/>
+              <path d="M920 782c140-7 271-1 391 8" opacity=".17"/>
+              <path d="M1035 821c144-6 273 0 340 5" opacity=".12"/>
+              <path d="M180 862c225-8 402-4 570 5" opacity=".09"/>
+              <path d="M640 912c226-7 435 0 620 10" opacity=".09"/>
+            </g>
+            <g fill="#d3c7b1">
+              <path d="M983 636h62v3h-62z" opacity=".42"/>
+              <path d="M1126 627h27v2h-27z" opacity=".4"/>
+              <path d="M742 677h91v2h-91z" opacity=".2"/>
+              <path d="M1284 936h242v2h-242z" opacity=".15"/>
+            </g>
+
+            <g fill="#0b0d0e">
+              <path d="M867 420h9v204h-9z"/>
+              <path d="M812 438h119v6H812z"/>
+              <path d="M826 471h93v4h-93z"/>
+              <path d="M790 455l-4 3M920 456l5 3M844 492l-4 2M900 492l4 2" stroke="#0b0d0e" stroke-width="4"/>
+              <path d="M1010 630h228l196 75-42 61-289-70z" opacity=".96"/>
+              <path d="M1046 706l40-58 70 12-31 60z" fill="#171a1a"/>
+              <path d="M1180 742l35-49 64 18-29 52z" fill="#151819"/>
+              <path d="M1310 787l34-47 58 20-28 46z" fill="#181b1b"/>
+              <path d="M1421 826l31-40 50 25-28 36z" fill="#131617"/>
+              <path d="M1526 870l20-23 54 30v39z" fill="#101314"/>
+            </g>
+            <g stroke="#0b0d0e" fill="none" stroke-linecap="round">
+              <path d="M0 368c226 82 540 102 812 51" stroke-width="2.2" opacity=".75"/>
+              <path d="M0 393c247 82 520 98 811 44" stroke-width="1.2" opacity=".56"/>
+              <path d="M876 442c181-43 407-44 770 13" stroke-width="1.8" opacity=".62"/>
+            </g>
+
+            <g>
+              <path d="M753 616c22-5 41-5 58 1l-7 4h-44z" fill="#151818"/>
+              <path d="M770 610v-19l18-3-5 9 10 2-6 5z" fill="#121515"/>
+            </g>
+            <g>
+              <circle cx="1044" cy="684" r="9" fill="#ab3024"/>
+              <path d="M1036 684h16v5h-16z" fill="#1e1d1a" opacity=".5"/>
+              <path d="M1044 693v17" stroke="#93271e" stroke-width="2"/>
+            </g>
+
+            <g fill="#111515">
+              <path d="M0 812c75-22 123-19 163 14 28 23 66 37 125 53l38 121H0z"/>
+              <path d="M34 850c51-1 86 9 114 32 35 29 53 49 73 107l-32 11c-23-54-47-79-85-101-28-17-47-21-70-19z" fill="#1d2120"/>
+              <path d="M0 746c31-16 53-17 78-3 19 11 30 25 33 43-25-10-45-9-63 8C25 810 12 820 0 825z" opacity=".6"/>
+            </g>
+            <g stroke="#292d2b" stroke-width="2" fill="none" opacity=".55">
+              <path d="M76 806c-8-31-21-58-39-83M92 805c1-32 12-67 32-94M109 811c7-25 20-42 41-56M143 824c17-21 36-31 61-33"/>
+            </g>
+
+            <path d="M0 0h1600v1000H0z" fill="url(#sea-vignette)"/>
+          </svg>
+        </figure>
+        <figure class="shot shot--crossing" data-title="踏切" data-time="22:47" data-label="空镜头 03 — 踏切 / 22:47">
+          <svg class="shot__svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" focusable="false" role="presentation">
+            <defs>
+              <linearGradient id="night-sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#080c10"/>
+                <stop offset=".48" stop-color="#111a1e"/>
+                <stop offset=".77" stop-color="#292a28"/>
+                <stop offset="1" stop-color="#4a372d"/>
+              </linearGradient>
+              <linearGradient id="night-ground" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#1a1b1b"/>
+                <stop offset="1" stop-color="#080909"/>
+              </linearGradient>
+              <radialGradient id="lamp-glow" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#ff6b4e" stop-opacity=".95"/>
+                <stop offset=".16" stop-color="#d63d2b" stop-opacity=".72"/>
+                <stop offset=".52" stop-color="#b52c20" stop-opacity=".2"/>
+                <stop offset="1" stop-color="#a6281e" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="night-vignette" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#030405" stop-opacity=".58"/>
+                <stop offset=".42" stop-color="#030405" stop-opacity="0"/>
+                <stop offset="1" stop-color="#030405" stop-opacity=".58"/>
+              </linearGradient>
+              <filter id="night-blur" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="22"/>
+              </filter>
+              <pattern id="crossing-stripes" width="60" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <rect width="60" height="60" fill="#d6c7ad"/>
+                <rect width="30" height="60" fill="#8f241c"/>
+              </pattern>
+            </defs>
+
+            <rect width="1600" height="1000" fill="url(#night-sky)"/>
+            <g fill="#c8c1b2">
+              <circle cx="303" cy="176" r="1.1" opacity=".22"/>
+              <circle cx="522" cy="113" r=".9" opacity=".2"/>
+              <circle cx="748" cy="220" r="1.1" opacity=".16"/>
+              <circle cx="1003" cy="132" r=".8" opacity=".2"/>
+              <circle cx="1284" cy="248" r="1.1" opacity=".14"/>
+              <circle cx="1440" cy="118" r=".8" opacity=".18"/>
+              <circle cx="176" cy="370" r=".7" opacity=".12"/>
+              <circle cx="681" cy="356" r=".8" opacity=".14"/>
+              <circle cx="1120" cy="380" r=".7" opacity=".12"/>
+            </g>
+            <ellipse cx="1180" cy="672" rx="610" ry="180" fill="#5c2c1d" opacity=".2" filter="url(#night-blur)"/>
+            <ellipse cx="1180" cy="696" rx="310" ry="86" fill="#a52b1f" opacity=".22" filter="url(#night-blur)"/>
+
+            <g fill="#0b0c0d">
+              <path d="M0 663l75-9 22 7 38-18 52 14 43-4 34 8 31-23 56 19 28-6 44 9 55-15 29 14 34-4 48 8 44-16 31 14 48-5 26 7 38-12 34 9 46-4 31 12 54-8 41 7 43-3 38 9 32-11 45 10 35-5 42 8 37-12 29 9 49-4 38 10 28-6 43 4 36-7 30 9 42-5 25 5v44H0z"/>
+              <path d="M0 687h1600v30H0z"/>
+            </g>
+            <g fill="#e0c9a9" opacity=".62">
+              <rect x="184" y="664" width="8" height="4"/>
+              <rect x="332" y="658" width="12" height="5"/>
+              <rect x="572" y="670" width="7" height="4"/>
+              <rect x="708" y="661" width="11" height="4"/>
+              <rect x="1366" y="657" width="9" height="4"/>
+              <rect x="1452" y="668" width="14" height="4"/>
+              <rect x="1230" y="662" width="5" height="3"/>
+              <rect x="829" y="668" width="6" height="3"/>
+            </g>
+            <g fill="#090a0b">
+              <path d="M0 716h1600v24H0z"/>
+              <path d="M40 682h88v-77h18v77h62v-36h43v36h83v-61h16v61h109v-29h69v29h82v-49h22v49h80v-18h57v18h89v-36h15v36h100v-12h72v12h95v-27h17v27h96v-41h23v41h100v-23h51v23h108v-11h45v11h92v30H0z" opacity=".76"/>
+            </g>
+
+            <g stroke="#111415" fill="none" stroke-linecap="round">
+              <path d="M-50 520c264 105 601 150 999 107 228-25 437-4 696 57" stroke-width="2.2"/>
+              <path d="M-20 558c267 101 575 128 946 84 259-30 468-9 706 50" stroke-width="1.2"/>
+              <path d="M583 640l16-240M1245 640l20-300" stroke-width="2"/>
+              <path d="M583 400c193 54 410 57 677-2" stroke-width="1.4"/>
+            </g>
+
+            <g fill="url(#night-ground)">
+              <path d="M0 700h1600v300H0z"/>
+            </g>
+            <g>
+              <path d="M162 1000L703 710l122 0 613 290z" fill="#101112"/>
+              <path d="M208 1000l492-285 66 2 486 283z" fill="#191816"/>
+              <g fill="#292723">
+                <path d="M300 969l386-225 27 0 326 145-23 2-303-138-30 2-369 218z" opacity=".55"/>
+                <path d="M364 925l360-199 29 1 297 127-25 1-275-119-34 2-348 195z" opacity=".4"/>
+                <path d="M444 876l326-165 21 1 261 105-21 1-243-98-27 1-316 163z" opacity=".32"/>
+                <path d="M524 827l287-125 16 0 220 84-17 2-206-78-19 0-280 123z" opacity=".26"/>
+                <path d="M600 779l239-83 10 0 177 63-14 2-165-59-12 0-232 82z" opacity=".2"/>
+              </g>
+              <g stroke="#d1c5ae" fill="none">
+                <path d="M277 1000L729 718" stroke-width="7" opacity=".74"/>
+                <path d="M477 1000L750 718" stroke-width="5" opacity=".57"/>
+                <path d="M1080 1000L788 719" stroke-width="5" opacity=".57"/>
+                <path d="M1290 1000L808 718" stroke-width="7" opacity=".74"/>
+                <path d="M372 968l428-220M451 909l364-174M541 846l293-130M612 801l235-100M674 765l187-76" stroke-width="1.3" opacity=".4"/>
+              </g>
+              <g stroke="#4d241d" fill="none" opacity=".45">
+                <path d="M1166 1000L789 720" stroke-width="13"/>
+                <path d="M1070 1000L786 720" stroke-width="8"/>
+              </g>
+            </g>
+
+            <g>
+              <rect x="1174" y="154" width="28" height="646" fill="#0b0c0d"/>
+              <path d="M1201 158v638" stroke="#b1a18a" stroke-opacity=".16" stroke-width="1.4"/>
+              <rect x="1152" y="250" width="71" height="13" fill="#0e0f10"/>
+              <rect x="1135" y="205" width="106" height="9" fill="#0e0f10" stroke="#c0b199" stroke-opacity=".24" stroke-width="1.3" transform="rotate(-43 1188 209)"/>
+              <rect x="1135" y="205" width="106" height="9" fill="#0e0f10" stroke="#c0b199" stroke-opacity=".24" stroke-width="1.3" transform="rotate(43 1188 209)"/>
+              <g transform="translate(1191 325)">
+                <circle cx="-37" cy="-31" r="17" fill="#230c09" stroke="#d6c7ad" stroke-width="2"/>
+                <circle cx="-37" cy="-31" r="9" fill="#671a13"/>
+                <circle cx="37" cy="-31" r="17" fill="#230c09" stroke="#d6c7ad" stroke-width="2"/>
+                <circle cx="37" cy="-31" r="25" fill="url(#lamp-glow)" filter="url(#night-blur)"/>
+                <circle cx="37" cy="-31" r="11" fill="#f15a43"/>
+                <circle cx="37" cy="-31" r="5" fill="#ffe0bd"/>
+                <path d="M-19 -32h38v24h-38z" fill="#0d0e0f" stroke="#8c8272" stroke-width="1"/>
+              </g>
+              <g transform="translate(1470 790) rotate(-13)">
+                <rect x="-410" y="-8" width="520" height="26" fill="url(#crossing-stripes)"/>
+                <rect x="-410" y="-8" width="520" height="26" fill="none" stroke="#0b0c0d" stroke-width="5"/>
+              </g>
+              <rect x="1136" y="684" width="104" height="20" fill="#121314"/>
+              <rect x="1152" y="704" width="72" height="96" fill="#101112"/>
+              <g transform="translate(1188 750)">
+                <circle r="30" fill="#161718" stroke="#302f2b" stroke-width="2"/>
+                <circle r="16" fill="#090a0a"/>
+                <circle r="4" fill="#c9b9a0" opacity=".5"/>
+              </g>
+              <path d="M1166 778l-24 222M1211 778l19 222" stroke="#080909" stroke-width="5"/>
+            </g>
+
+            <g fill="#0b0c0d">
+              <rect x="423" y="590" width="8" height="128"/>
+              <rect x="387" y="612" width="79" height="5"/>
+              <path d="M424 718l-37 44h77z"/>
+              <rect x="740" y="592" width="6" height="114"/>
+              <path d="M743 592l-25-18v18z"/>
+            </g>
+            <g stroke="#bfb5a2" fill="none" opacity=".32">
+              <path d="M0 782c210 8 369 5 548-9M1120 826c166 9 323 4 480-10" stroke-width="1"/>
+              <path d="M0 862c252 4 447 0 628-9M1172 906c131 4 283 0 428-7" stroke-width=".8"/>
+            </g>
+            <g fill="#a83024">
+              <rect x="1043" y="689" width="5" height="11" opacity=".55"/>
+              <rect x="1392" y="708" width="8" height="16" opacity=".7"/>
+            </g>
+            <g fill="#d0c5b0">
+              <circle cx="1188" cy="238" r="1.3" opacity=".45"/>
+              <circle cx="852" cy="518" r="1.2" opacity=".3"/>
+              <circle cx="1298" cy="566" r="1" opacity=".28"/>
+              <circle cx="992" cy="664" r=".9" opacity=".26"/>
+            </g>
+            <rect width="1600" height="1000" fill="url(#night-vignette)"/>
+          </svg>
+        </figure>
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="hero__frame" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="hero__kicker">
+            <span class="hero__rule" aria-hidden="true"></span>
+            <span>第一话 / 余白</span>
+            <span class="hero__kicker-en" lang="en">A QUIET PORTFOLIO</span>
+          </p>
+
+          <div class="hero__name">
+            <h1 class="hero__title" id="hero-title" aria-label="AS">
+              <span class="hero__initial hero__initial--a" aria-hidden="true">A</span>
+              <span class="hero__initial hero__initial--s" aria-hidden="true">S</span>
+            </h1>
+            <div class="hero__ident">
+              <p class="hero__role">游戏程序 / 技术美术</p>
+              <span class="hero__seal" aria-hidden="true">序</span>
+            </div>
+          </div>
+
+          <p class="hero__line">把规则写成世界<span class="hero__fullstop" aria-hidden="true">。</span></p>
+          <p class="hero__sub">独立游戏开发者 — Unity / C# / 系统设计</p>
+          <a class="hero__work" href="#the-law">
+            <span class="hero__work-no" aria-hidden="true">01</span>
+            <span>近作 — The Law / 回合制策略</span>
+            <span class="hero__work-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <aside class="hero__project" aria-label="精选作品">
+          <a class="project-card" href="#the-law">
+            <span class="project-card__top">
+              <span>SELECTED WORK</span>
+              <span>NO. 01</span>
+            </span>
+            <span class="project-card__title">The Law</span>
+            <span class="project-card__meta">
+              <span>回合制策略游戏</span>
+              <span class="project-card__arrow" aria-hidden="true">→</span>
+            </span>
+            <span class="project-card__note">独立完成全部后端系统</span>
+          </a>
+        </aside>
+
+        <div class="hero__caption" aria-hidden="true" data-caption>空镜头 01 — 帰り道 / 17:42</div>
+
+        <div class="hero__foot">
+          <a class="scroll-cue" href="#about">
+            <span class="scroll-cue__arrow" aria-hidden="true"></span>
+            <span>SCROLL / 关于我</span>
+          </a>
+          <div class="shot-ui" role="group" aria-label="空镜头切换">
+            <span class="shot-ui__label" aria-hidden="true">空镜头</span>
+            <button class="shot-btn is-active" type="button" data-shot="0" aria-label="切换到空镜头 01：帰り道，17:42" aria-pressed="true"><span aria-hidden="true">01</span></button>
+            <button class="shot-btn" type="button" data-shot="1" aria-label="切换到空镜头 02：海辺，06:12" aria-pressed="false"><span aria-hidden="true">02</span></button>
+            <button class="shot-btn" type="button" data-shot="2" aria-label="切换到空镜头 03：踏切，22:47" aria-pressed="false"><span aria-hidden="true">03</span></button>
+            <button class="shot-pause" type="button" aria-label="暂停空镜头轮播">
+              <span class="shot-pause__mark" aria-hidden="true" data-pause-mark>Ⅱ</span>
+              <span data-pause-label>暂停</span>
+            </button>
+          </div>
+                  </div>
+      </div>
+      <div class="hero__splice" aria-hidden="true"></div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about__inner">
+        <div class="about__rail">
+          <span class="about__rail-title"><span class="about__rail-square" aria-hidden="true"></span>其之壹 / 关于我</span>
+          <span class="about__rail-mid" aria-hidden="true">PROFILE — 人物 / 001</span>
+          <span class="about__rail-page" aria-hidden="true">01</span>
+        </div>
+
+        <div class="about__grid">
+          <header class="about__head reveal">
+            <span class="about__head-index" aria-hidden="true">壱</span>
+            <h2 class="about__title" id="about-title">关于我</h2>
+            <span class="about__seal" aria-hidden="true">人</span>
+            <p class="about__head-note" aria-hidden="true">PROFILE / 001<br>GAME PROGRAMMER<br>TECHNICAL ARTIST</p>
+          </header>
+
+          <figure class="id-plate reveal">
+            <div class="id-plate__head">
+              <span>EMPTY FRAME / 02:14</span>
+              <span>SELF — 001</span>
+            </div>
+            <div class="id-plate__art">
+              <svg class="id-plate__svg" viewBox="0 0 600 760" preserveAspectRatio="xMidYMid slice" focusable="false" role="presentation">
+                <defs>
+                  <linearGradient id="plate-room" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#12100e"/>
+                    <stop offset=".55" stop-color="#100e0c"/>
+                    <stop offset="1" stop-color="#080706"/>
+                  </linearGradient>
+                  <linearGradient id="plate-window" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#1a2225"/>
+                    <stop offset=".65" stop-color="#333a3a"/>
+                    <stop offset="1" stop-color="#4a463c"/>
+                  </linearGradient>
+                  <linearGradient id="plate-screen" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#24201a"/>
+                    <stop offset="1" stop-color="#171410"/>
+                  </linearGradient>
+                  <linearGradient id="plate-beam" x1="0" y1="0" x2=".8" y2="1">
+                    <stop offset="0" stop-color="#e5d6bc" stop-opacity=".13"/>
+                    <stop offset="1" stop-color="#e5d6bc" stop-opacity="0"/>
+                  </linearGradient>
+                  <radialGradient id="plate-glow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0" stop-color="#e6d7bd" stop-opacity=".35"/>
+                    <stop offset="1" stop-color="#e6d7bd" stop-opacity="0"/>
+                  </radialGradient>
+                  <radialGradient id="plate-vignette" cx="50%" cy="46%" r="72%">
+                    <stop offset=".45" stop-color="#040404" stop-opacity="0"/>
+                    <stop offset="1" stop-color="#040404" stop-opacity=".72"/>
+                  </radialGradient>
+                  <filter id="plate-blur" x="-50%" y="-50%" width="200%" height="200%">
+                    <feGaussianBlur stdDeviation="14"/>
+                  </filter>
+                </defs>
+
+                <rect width="600" height="760" fill="url(#plate-room)"/>
+                <g stroke="#948570" stroke-opacity=".1" stroke-width="1">
+                  <path d="M0 116h600M0 454h600"/>
+                  <path d="M426 0v454M512 0v454"/>
+                </g>
+
+                <g>
+                  <rect x="48" y="46" width="292" height="322" fill="url(#plate-window)"/>
+                  <circle cx="274" cy="124" r="82" fill="#d8ccb8" opacity=".12" filter="url(#plate-blur)"/>
+                  <circle cx="274" cy="124" r="32" fill="#e1d5bf" opacity=".52"/>
+                  <g fill="#101416" opacity=".7">
+                    <path d="M48 310h38v-37h28v37h45v-58h33v58h40v-24h28v24h50v-48h30v48z"/>
+                    <path d="M48 333c42-18 84-12 113 1 31 14 61 14 91 2 25-10 51-9 88 4v28H48z" opacity=".5"/>
+                  </g>
+                  <g fill="#d8cbb5" opacity=".3">
+                    <rect x="84" y="288" width="3" height="3"/>
+                    <rect x="161" y="268" width="4" height="3"/>
+                    <rect x="238" y="300" width="3" height="3"/>
+                    <rect x="307" y="258" width="3" height="3"/>
+                  </g>
+                  <g stroke="#080807" fill="none">
+                    <rect x="48" y="46" width="292" height="322" stroke-width="12"/>
+                    <path d="M194 46v322M48 207h292" stroke-width="7"/>
+                  </g>
+                  <path d="M340 46h42c-7 55-4 131-13 178-9 49-23 100-29 144h-28c7-59 13-115 17-168 4-62 3-111 11-154z" fill="#c0b29d" opacity=".07"/>
+                  <path d="M35 40c-4 92-1 201 3 338l15-2C48 242 49 132 53 39z" fill="#c0b29d" opacity=".05"/>
+                  <path d="M48 368l264 1 158 392H-40z" fill="url(#plate-beam)"/>
+                </g>
+
+                <rect y="486" width="600" height="274" fill="#080706"/>
+                <path d="M0 486h600v7H0z" fill="#80715e" opacity=".35"/>
+                <path d="M0 506h600" stroke="#1c1814" stroke-width="1"/>
+
+                <g>
+                  <rect x="316" y="246" width="246" height="166" rx="2" fill="#171411" stroke="#8f806b" stroke-opacity=".5"/>
+                  <rect x="327" y="257" width="224" height="137" fill="url(#plate-screen)"/>
+                  <g fill="#d8cbb4">
+                    <rect x="344" y="279" width="57" height="3" opacity=".3"/>
+                    <rect x="410" y="279" width="28" height="3" opacity=".18"/>
+                    <rect x="344" y="294" width="30" height="2.5" opacity=".18"/>
+                    <rect x="383" y="294" width="91" height="2.5" opacity=".25"/>
+                    <rect x="355" y="309" width="48" height="2.5" opacity=".22"/>
+                    <rect x="412" y="309" width="65" height="2.5" opacity=".12"/>
+                    <rect x="355" y="324" width="82" height="2.5" opacity=".2"/>
+                    <rect x="446" y="324" width="30" height="2.5" opacity=".11"/>
+                    <rect x="344" y="350" width="100" height="2.5" opacity=".14"/>
+                    <rect x="344" y="365" width="61" height="2.5" opacity=".1"/>
+                  </g>
+                  <g fill="#c74230">
+                    <rect x="344" y="337" width="33" height="3" opacity=".8"/>
+                    <circle cx="535" cy="381" r="2.5"/>
+                  </g>
+                  <g stroke="#d8cbb4" stroke-width="1" opacity=".14">
+                    <path d="M355 342h12M456 294h17M472 365h48"/>
+                  </g>
+                  <path d="M422 412h35v43h-35z" fill="#14110e"/>
+                  <path d="M396 454h87l13 20h-113z" fill="#0b0908" stroke="#6e604e" stroke-opacity=".35"/>
+                  <path d="M481 456c33 4 53 14 58 34" stroke="#4c4134" stroke-width="2" fill="none" opacity=".45"/>
+                </g>
+
+                <g>
+                  <ellipse cx="442" cy="538" rx="165" ry="38" fill="url(#plate-glow)" opacity=".35"/>
+                  <path d="M285 528l240-1 41 67-309 3z" fill="#12100d" stroke="#8b7b64" stroke-opacity=".42"/>
+                  <path d="M304 540l193-1 23 40-238 2z" fill="#080706" stroke="#6f604d" stroke-opacity=".28"/>
+                  <g stroke="#b3a48d" stroke-opacity=".24">
+                    <path d="M320 545l10 32M342 545l10 32M364 545l10 32M386 545l10 32M408 545l10 32M430 545l10 32M452 545l10 32M474 545l10 32"/>
+                    <path d="M315 554l198-2M311 566l204-2M307 578l208-2"/>
+                  </g>
+                  <path d="M520 565c34 6 51 20 53 42" stroke="#4b4034" stroke-width="4" fill="none" stroke-linecap="round"/>
+                </g>
+
+                <g>
+                  <path d="M150 470h58v55c0 9-8 15-17 15h-24c-9 0-17-6-17-15z" fill="#a53024"/>
+                  <path d="M208 484c20-4 31 7 27 21-3 10-12 15-25 13" fill="none" stroke="#a53024" stroke-width="7"/>
+                  <ellipse cx="179" cy="470" rx="29" ry="7" fill="#0c0a09"/>
+                  <ellipse cx="179" cy="470" rx="23" ry="4.5" fill="#5b2a20"/>
+                  <g stroke="#d4c6af" fill="none" stroke-width="2" opacity=".16">
+                    <path d="M167 454c-8-14 4-20-2-34M183 450c7-14-1-21 4-33M197 457c-5-10 5-17 2-24"/>
+                  </g>
+                  <path d="M191 489h18v2h-18z" fill="#d5c6ad" opacity=".28"/>
+                </g>
+
+                <g>
+                  <path d="M76 516h98l12 17H68z" fill="#d4c6b0" opacity=".17"/>
+                  <path d="M78 524h90l8 12H71z" fill="#d4c6b0" opacity=".1"/>
+                  <path d="M87 536l55-4 2 3-57 4z" fill="#d4c6b0" opacity=".3"/>
+                  <path d="M87 543l37-2" stroke="#d4c6b0" opacity=".15"/>
+                  <path d="M159 521l20 26" stroke="#b03a2c" stroke-width="3" opacity=".75"/>
+                </g>
+
+                <g>
+                  <path d="M535 437v61" stroke="#5c5041" stroke-width="2"/>
+                  <path d="M493 421c0-34 18-54 43-54s43 20 43 54" fill="none" stroke="#8a7b66" stroke-width="4" opacity=".6"/>
+                  <path d="M492 430c-11 1-17 11-16 25 1 12 8 19 18 18l7-2v-39z" fill="#0c0a09" stroke="#8a7b66" stroke-opacity=".35"/>
+                  <path d="M580 430c11 1 17 11 16 25-1 12-8 19-18 18l-7-2v-39z" fill="#0c0a09" stroke="#8a7b66" stroke-opacity=".35"/>
+                </g>
+
+                <g>
+                  <path d="M32 349v139M32 488h85" stroke="#514538" stroke-width="2" opacity=".4"/>
+                  <path d="M32 393h57" stroke="#0a0908" stroke-width="6"/>
+                  <path d="M58 400c-2 28-14 53-32 73M70 400c3 31 17 54 37 69" stroke="#0a0908" stroke-width="2" fill="none" opacity=".6"/>
+                </g>
+
+                <g fill="#d0c1a9" opacity=".35">
+                  <circle cx="350" cy="93" r="1.3"/>
+                  <circle cx="381" cy="146" r="1"/>
+                  <circle cx="463" cy="68" r="1.1"/>
+                  <circle cx="530" cy="216" r="1"/>
+                  <circle cx="75" cy="416" r="1.1"/>
+                </g>
+                <rect width="600" height="760" fill="url(#plate-vignette)"/>
+              </svg>
+              <span class="id-plate__art-label" aria-hidden="true">无人值守 / 深夜</span>
+              <span class="id-plate__art-time" aria-hidden="true">02:14</span>
+            </div>
+            <figcaption class="id-plate__foot">
+              <span class="id-plate__mark" aria-hidden="true">AS</span>
+              <span class="id-plate__cap">
+                <strong>游戏程序 / 技术美术</strong>
+              </span>
+            </figcaption>
+          </figure>
+
+          <div class="about__copy reveal">
+            <p class="eyebrow about__eyebrow">ABOUT / 从数据到世界</p>
+            <p class="about__lead">把数据写成行为，<br>把行为写成世界。</p>
+            <p class="about__bio">热爱游戏开发，专注于 <strong>Unity C#</strong> 后端逻辑与系统架构设计。善于用数据定义行为，追求代码的可维护性与可扩展性。目前独立完成了回合制策略游戏<strong>《The Law》</strong>的全部后端系统。</p>
+
+            <dl class="stats" aria-label="项目与技能数据">
+              <div class="stat">
+                <span class="stat__no" aria-hidden="true">01</span>
+                <dt class="stat__label">游戏项目</dt>
+                <dd class="stat__value">1</dd>
+              </div>
+              <div class="stat">
+                <span class="stat__no" aria-hidden="true">02</span>
+                <dt class="stat__label">技术栈熟练</dt>
+                <dd class="stat__value">C# / Unity</dd>
+              </div>
+              <div class="stat">
+                <span class="stat__no" aria-hidden="true">03</span>
+                <dt class="stat__label">设计模式应用</dt>
+                <dd class="stat__value">5+</dd>
+              </div>
+            </dl>
+
+            <div class="about__mini-contact">
+              <p class="eyebrow about__mini-label">联络 / DIRECT</p>
+              <a href="https://github.com/AS17514" target="_blank" rel="noopener noreferrer">
+                <span>GitHub / AS17514</span><span class="mini-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a href="mailto:13313856146@163.com">
+                <span>13313856146@163.com</span><span class="mini-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <article class="law reveal" id="the-law" aria-labelledby="law-title">
+          <div class="law__head">
+            <p class="eyebrow law__eyebrow"><span class="law__square" aria-hidden="true"></span>SELECTED WORK / 01</p>
+            <h3 class="law__title" id="law-title">
+              <span class="law__the">The</span>
+              <span class="law__name">Law</span>
+            </h3>
+            <p class="law__sub">回合制策略游戏 <span aria-hidden="true">/</span> <span lang="en">TURN-BASED STRATEGY</span></p>
+            <span class="law__seal" aria-hidden="true">法</span>
+          </div>
+
+          <div class="law__body">
+            <p class="law__desc">独立完成全部后端逻辑与核心系统的设计与实现，构建了完整的回合制战斗框架。</p>
+
+            <div class="law__section">
+              <h4 class="law__label">职责 / RESPONSIBILITIES</h4>
+              <ol class="law__list">
+                <li><span class="law__list-no" aria-hidden="true">01</span>回合制战斗框架</li>
+                <li><span class="law__list-no" aria-hidden="true">02</span>DFS 骰子校验系统</li>
+                <li><span class="law__list-no" aria-hidden="true">03</span>状态机 + 字典注册机制</li>
+                <li><span class="law__list-no" aria-hidden="true">04</span>多层技能体系</li>
+              </ol>
+            </div>
+
+            <div class="law__section">
+              <h4 class="law__label">技术 / TECH</h4>
+              <ul class="law__tags" aria-label="技术栈">
+                <li>Unity</li>
+                <li>C#</li>
+                <li>状态模式</li>
+                <li>观察者模式</li>
+              </ul>
+            </div>
+
+            <div class="law__actions">
+              <a class="law__link" href="https://github.com/AS17514/TheLaw" target="_blank" rel="noopener noreferrer">
+                <span>查看源码</span>
+                <span class="law__link-sub">GitHub / AS17514/TheLaw <span aria-hidden="true">↗</span></span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="contact__inner">
+      <div class="contact__top">
+        <div class="contact__intro">
+          <p class="eyebrow contact__eyebrow"><span class="contact__square" aria-hidden="true"></span>CONTACT / 其之贰</p>
+          <h2 class="contact__title" id="contact-title">联络</h2>
+        </div>
+
+        <div class="contact__links">
+          <a class="contact-link" href="https://github.com/AS17514" target="_blank" rel="noopener noreferrer">
+            <span class="contact-link__label">GitHub — 源码与近况</span>
+            <span class="contact-link__value">@AS17514</span>
+            <span class="contact-link__arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-link" href="mailto:13313856146@163.com">
+            <span class="contact-link__label">Email — 直接联系</span>
+            <span class="contact-link__value">13313856146@163.com</span>
+            <span class="contact-link__arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact__bottom">
+        <span class="contact__brand">AS <span aria-hidden="true">—</span> 余白</span>
+        <a class="contact__return" href="#top" aria-label="回到开场">
+          <span class="contact__return-seal" aria-hidden="true">序</span>
+          <span class="contact__return-copy">
+            <span class="contact__return-title">回到开场</span>
+            <span class="contact__return-en">BACK TO OPENING</span>
+          </span>
+          <span class="contact__return-arrow" aria-hidden="true">↑</span>
+        </a>
+      </div>
+      <span class="contact__seal" aria-hidden="true">終</span>
+    </div>
+  </footer>
+
+  <script src="/baseline/script.js" defer></script>
+</body>
 </html>
